@@ -1,4 +1,4 @@
-# OpenTV
+# OpenTV.
 
 **A free, open-source IPTV player for Android TV, Fire TV, phones and tablets** — coming to Google Play, with a companion app for Apple TV, iPhone, iPad and Mac.
 
