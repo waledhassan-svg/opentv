@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">OpenTV</string>
+    <string name="app_name">Waled TV</string>
 
     <!-- ============================ Common / reused ============================ -->
     <string name="common_done">Done</string>
@@ -20,7 +20,7 @@
     <string name="dl_status_failed">Failed: %1$s</string>
     <string name="dl_channel_name">Downloads</string>
     <string name="dl_channel_desc">Shows progress while a movie or show downloads.</string>
-    <string name="dl_notification_title">OpenTV — downloading</string>
+    <string name="dl_notification_title">Waled TV - downloading</string>
     <string name="vod_download">Download</string>
     <string name="vod_downloading_pct">Downloading %1$d%%</string>
     <string name="vod_download_queued">Queued…</string>
