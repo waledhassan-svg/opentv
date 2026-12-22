@@ -12,7 +12,7 @@ android {
 
     defaultConfig {
         applicationId = "app.opentv"
-        minSdk = 23
+        minSdk = 21
         targetSdk = 36
         versionCode = 40
         versionName = "0.15.3"
